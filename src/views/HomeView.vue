@@ -2,18 +2,13 @@
   <section class="hero section">
     <div class="container hero-inner">
       <div class="hero-content">
-        <span class="tag">Available for work</span>
         <h1 class="hero-title">Hi, I'm <span class="highlight">Kiên Vũ</span></h1>
         <p class="hero-sub">
-          Software engineer building clean, performant web experiences.
-          I love turning ideas into products people enjoy using.
+          <!-- TODO: Viết giới thiệu ngắn về bản thân ở đây -->
         </p>
         <div class="hero-actions">
           <RouterLink to="/projects" class="btn btn-primary">View Projects</RouterLink>
-          <RouterLink to="/contact" class="btn btn-outline">Get in Touch</RouterLink>
-        </div>
-        <div class="hero-skills">
-          <span class="tag" v-for="skill in skills" :key="skill">{{ skill }}</span>
+          <RouterLink to="/posts" class="btn btn-outline">Read Posts</RouterLink>
         </div>
       </div>
       <div class="hero-avatar" aria-hidden="true">KV</div>
@@ -22,7 +17,7 @@
 </template>
 
 <script setup>
-const skills = ['Vue', 'TypeScript', 'Node.js', 'Python', 'Git']
+// Nội dung trang chủ đặt trực tiếp trong template ở trên.
 </script>
 
 <style scoped>

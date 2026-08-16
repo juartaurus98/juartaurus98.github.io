@@ -4,9 +4,8 @@
       <RouterLink to="/" class="logo">KV</RouterLink>
       <nav class="nav-links">
         <RouterLink to="/">Home</RouterLink>
-        <RouterLink to="/about">About</RouterLink>
         <RouterLink to="/projects">Projects</RouterLink>
-        <RouterLink to="/contact">Contact</RouterLink>
+        <RouterLink to="/posts">Posts</RouterLink>
       </nav>
       <button class="menu-btn" @click="open = !open" aria-label="Toggle menu">
         <span :class="{ active: open }">&#9776;</span>
@@ -14,9 +13,8 @@
     </div>
     <nav class="mobile-menu" v-show="open" @click="open = false">
       <RouterLink to="/">Home</RouterLink>
-      <RouterLink to="/about">About</RouterLink>
       <RouterLink to="/projects">Projects</RouterLink>
-      <RouterLink to="/contact">Contact</RouterLink>
+      <RouterLink to="/posts">Posts</RouterLink>
     </nav>
   </header>
 </template>

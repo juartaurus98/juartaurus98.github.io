@@ -2,9 +2,9 @@ import { createRouter, createWebHistory } from 'vue-router'
 
 const routes = [
   { path: '/', component: () => import('../views/HomeView.vue') },
-  { path: '/about', component: () => import('../views/AboutView.vue') },
   { path: '/projects', component: () => import('../views/ProjectsView.vue') },
-  { path: '/contact', component: () => import('../views/ContactView.vue') },
+  { path: '/posts', component: () => import('../views/PostsView.vue') },
+  { path: '/posts/:slug', component: () => import('../views/PostView.vue') },
 ]
 
 export default createRouter({

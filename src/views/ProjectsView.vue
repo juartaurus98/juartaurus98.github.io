@@ -4,7 +4,7 @@
       <h1 class="section-title">Projects</h1>
       <p class="section-sub">Things I've built and shipped</p>
 
-      <div class="projects-grid">
+      <div v-if="projects.length" class="projects-grid">
         <article class="project-card" v-for="project in projects" :key="project.title">
           <div class="project-header">
             <span class="project-icon">{{ project.icon }}</span>
@@ -30,37 +30,16 @@
           </div>
         </article>
       </div>
+
+      <p v-else class="empty">Chưa có dự án nào. Hãy quay lại sau nhé!</p>
     </div>
   </section>
 </template>
 
 <script setup>
-const projects = [
-  {
-    icon: '🚀',
-    title: 'Project Alpha',
-    description: 'A full-stack web application with real-time features. Built for scale with a modern tech stack.',
-    tags: ['Vue', 'Node.js', 'PostgreSQL'],
-    github: 'https://github.com/juartaurus98',
-    demo: null,
-  },
-  {
-    icon: '🎮',
-    title: 'Project Beta',
-    description: 'An interactive tool that makes complex workflows simple. Focused on developer experience.',
-    tags: ['TypeScript', 'Vite', 'REST API'],
-    github: 'https://github.com/juartaurus98',
-    demo: null,
-  },
-  {
-    icon: '🧠',
-    title: 'Project Gamma',
-    description: 'An automation pipeline that saves hours of manual work. Integrates with multiple services.',
-    tags: ['Python', 'Docker', 'CI/CD'],
-    github: 'https://github.com/juartaurus98',
-    demo: null,
-  },
-]
+// Thêm dự án của bạn vào mảng này. Mỗi dự án có dạng:
+// { icon: '🚀', title: '...', description: '...', tags: ['...'], github: '...', demo: '...' }
+const projects = []
 </script>
 
 <style scoped>
@@ -124,5 +103,10 @@ const projects = [
   flex-wrap: wrap;
   gap: 0.4rem;
   margin-top: 0.25rem;
+}
+
+.empty {
+  color: var(--color-muted);
+  padding: 2rem 0;
 }
 </style>
